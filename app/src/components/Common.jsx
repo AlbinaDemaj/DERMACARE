@@ -1,3 +1,4 @@
+import BrandMark from "./BrandMark";
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
@@ -10,11 +11,7 @@ import { cartLines, fmtDuration, hoursOn, isUpcoming, isoDate, money, validators
 export function Logo({ light }) {
   return (
     <Link to="/" className="flex items-center gap-2.5 leading-none" aria-label="Dermacare home">
-      <svg viewBox="0 0 64 64" className="h-9 w-9 shrink-0" aria-hidden="true">
-        <rect width="64" height="64" rx="18" fill={light ? "#FBF7F2" : "#1D2A28"} />
-        <path d="M32 13c7 9 13 15 13 23a13 13 0 0 1-26 0c0-8 6-14 13-23z" fill="#F2B48C" />
-        <path d="M32 26v24" stroke={light ? "#FBF7F2" : "#1D2A28"} strokeWidth="2.5" strokeLinecap="round" />
-      </svg>
+      <BrandMark light={light} className="h-9 w-9" />
       <span>
         <span className={`block whitespace-nowrap font-display text-[22px] font-medium tracking-tight ${light ? "text-cream" : "text-ink"}`}>Dermacare</span>
         <span className={`block whitespace-nowrap text-[9px] font-semibold uppercase tracking-[0.32em] ${light ? "text-cream/55" : "text-muted"}`}>Skin clinic · Prizren</span>
